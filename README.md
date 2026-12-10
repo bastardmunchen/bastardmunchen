@@ -1,2 +1,1 @@
-# 01
-info
+<img src="https://files.catbox.moe/r589eo.png" />
