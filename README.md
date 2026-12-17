@@ -15,7 +15,7 @@
 <p align="center">
 Games: Persona, IdentityV, Danganronpa 
 <p align="center">
-Devil May Cry, Honkai Star Rail, Ensemble Stars 
+Devil May Cry, Honkai Star Rail, Ensemble Stars, Silver Palace 
  <p align="center">
 Animanga/Shows: Blue Lock, Chainsaw Man, Jujutsu Kaisen
  <p align="center"> 
