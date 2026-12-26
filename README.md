@@ -8,7 +8,7 @@ work in progress.. fixing..
 <details>
 <summary>BYI  ㅤDNI ㅤINTERESTS</summary>
 <p align="center">
-BYI  ㅤI am usually offtab so please whisper to interact! I am usually with my girlfriend Moya ❤︎⁠.
+BYI  ㅤI am usually offtab so please whisper to interact! I am usually with my girlfriend Moya ❤︎⁠
 <p align="center">
 DNI  ㅤbasic dni, pro/darkshippers, if you whitewash chars bc its your "style" gtfo  ??, -16; a whisper, small int is fine but I won't be friends with anyone younger than that 
 <p align="center">
