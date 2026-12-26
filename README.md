@@ -10,6 +10,6 @@ work in progress.. fixing..
 <p align="center">
 BYI  ㅤI am usually offtab so please whisper to interact! I am usually with my girlfriend Moya ❤︎⁠.
 <p align="center">
-DNI  ㅤbasic dni, pro/darkshippers, if you whitewash chars bc its your "style" gtfo  ??, -16; a whisper, small int is fine but I won't be friends with someone younger than that 
+DNI  ㅤbasic dni, pro/darkshippers, if you whitewash chars bc its your "style" gtfo  ??, -16; a whisper, small int is fine but I won't be friends with anyone younger than that 
 <p align="center">
 INTERESTS  ㅤPersona, IdentityV, Danganronpa, Devil May Cry, Honkai Star Rail, Ensemble Stars, Silver Palace, Blue Lock, Chainsaw Man, Sakamoto Days, Jujutsu Kaisen, Alice in Borderland, Weak Hero, Link Click, Moriarty the Patriot, Bungo Stray Dogs, Trigun, + 
